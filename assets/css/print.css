@@ -49,6 +49,11 @@
         padding-inline-start: 0;
         margin-top: 0.25rem;
     }
+    
+    .product {
+        break-inside: avoid;
+        page-break-inside: avoid;
+    }
 
     .products-section {
         border: none;
